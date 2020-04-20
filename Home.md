@@ -1,5 +1,3 @@
-# Home
-
 ## Certification of scrutineering software 
 
 From 2013 only WDSF certified software is allowed to use in WDSF events. This page explains the process of certification of scrutineering software products. The certification also covers PDA based software if it is used in WDSF competitions 
