@@ -3,11 +3,11 @@
 
 All requirements marked as "must" must be implemented. If one ore more are not implemented, the software cannot be certified.
 
-
 Requirements marked as "should" do not need to be implemented for a certification but are recommendations.
 
-
 Requirements marked as "action" describe additional information that must be provided prior the certification.
+
+You can download this table as an [Excel document](https://github.com/jaykay-design/WDSF-Competition-Software-Certification/raw/master/documents/WDSF%20scrutiny%20software%20certification.xlsx).
 
 <table>
 
@@ -1723,13 +1723,4 @@ must
 
 </table>
 
-</div>
-
-</div>
-
-<div class="pageSection group">
-
-<div class="pageSectionHeader">
-
-## Attachments:
 
