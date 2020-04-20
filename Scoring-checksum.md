@@ -81,7 +81,7 @@ The check sum must be calculated on the adjudicator's PDA and show immediately a
 
 The check sums must persists on the device until the end of an event so they can be compared to the checksum agreement form (see below) without having to be noted on any other document.
 
-See [this diagram](attachments/18251778/18841620.pdf) for a general idea of implementation.
+See [this diagram](https://github.com/jaykay-design/WDSF-Competition-Software-Certification/blob/master/documents/Checksum%20workflow.pdf) for a general idea of implementation.
 
 ## Checksum verification
 
@@ -116,10 +116,3 @@ Chairperson Scrutiny Adjudicator
 ----------------------------------------------------------------------------------------------------------
 
 Copies of this agreement must be provided to each involved party.
-
-
-
-## Attachments:
-
-
-[Visio-Handling of checksums on devices.vsd.pdf](attachments/18251778/18841620.pdf)
