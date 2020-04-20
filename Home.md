@@ -4,11 +4,13 @@ From 2013 only WDSF certified software is allowed to use in WDSF events. This pa
 
 ### Certification process The certification process is as follows: 
 
-1. As a vendor, download the [certification requirements](Certification-requirements_491806.html) and make sure, your software meets the requirements 
+1. As a vendor, download the [certification requirements](https://github.com/jaykay-design/WDSF-Competition-Software-Certification/wiki/Requirements) and make sure, your software meets the requirements 
 2. Once you are ready for testing, send your software along with a brief installation instruction to Dallas Williams (dallas.williams@wdsf.org) 
-3. For a faster testing, a TeamViewer session can be setup between the vendor and Olav 
-4. The software will be tested against the [certification requirements](Certification-requirements_491806.html)  as far as this is possible from remote 
-5. If a meeting at the vendor's site is required (for example if special PDA hardware is used) a meeting will be scheduled 6. After successful testing, Olav will give a detailed  testing report to the WDF sport director who will then hand out a "proof of certification" If you have any further questions on the certification process please get in contact with Dallas Williams who will guide you through the process. Please note that the communication has to be in English. 
+3. For a faster testing, a TeamViewer session can be setup between the vendor and Dallas
+4. The software will be tested against the [certification requirements](https://github.com/jaykay-design/WDSF-Competition-Software-Certification/wiki/Requirements) as far as this is possible from remote 
+5. If a meeting at the vendor's site is required (for example if special PDA hardware is used) a meeting will be scheduled 6. After successful testing, Dalls will give a detailed  testing report to the WDF sport director who will then hand out a "proof of certification" 
+
+If you have any further questions on the certification process please get in contact with Dallas Williams who will guide you through the process. Please note that the communication has to be in English. 
 
 ### WDSF Result API 
 
