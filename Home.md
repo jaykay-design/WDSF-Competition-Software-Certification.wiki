@@ -14,7 +14,7 @@ From 2013 only WDSF certified software is allowed to use in WDSF events. This pa
 
 ### WDSF Result API 
 
-One requirement is to support the WDSF API to transmit results back to WDSF. You can find information on this API [here](https://worlddancesport.atlassian.net/wiki/spaces/PUB/pages/491727/WDSF+API). 
+One requirement is to support the [WDSF API](https://github.com/jaykay-design/WDSF-API/wiki) to transmit results back to WDSF. 
 
 ### Grand Slam Exchange Format 
 
