@@ -64,8 +64,8 @@ Example for adjudicator "John Doe" in final round:
 Scores for couples in round X
 
 Waltz: 100: 8.75, 187:7.5, 171:9 = sha1("1008.75**1719**1877.5") = <span>a44de6a8dfceb50a9daec8bbd6396978922b89dc</span>  
-Tango: 100: 8.5, 187: 9.5, 171:7.25 = sha1("1008.5**1717.25*1879.5*") = <span>c761c665d845ee817bc0dd762236f80d71c8e839</span>  
-Quickstep: 100: 7.5, 187: 9, 171:6.25 = sha1("1007.5**1716.25*1879*") = <span><span>ea84c0bce571cc908c8de232d286bb9ff1b211e1</span></span>
+Tango: 100: 8.5, 187: 9.5, 171:7.25 = sha1("1008.5**1717.25**1879.5") = <span>c761c665d845ee817bc0dd762236f80d71c8e839</span>  
+Quickstep: 100: 7.5, 187: 9, 171:6.25 = sha1("1007.5**1716.25**1879") = <span><span>ea84c0bce571cc908c8de232d286bb9ff1b211e1</span></span>
 
 Order of dances = **Q**uickstep **T**ango **W**altz
 
