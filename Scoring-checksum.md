@@ -30,7 +30,7 @@ Checksum for "John Doe" in round 1 = 275a (10074) mod 10000 = **74**
 
 Attention! Do not count marks of couples which were set (star rule) as marks.
 
-### For scating final rounds
+### For skating final rounds
 
 For each dance calculate the SHA1 digest from the couple's start number joined in ascending order of the rank given by an adjudicator.  
 Calculate the SHA1 digest of the all dance's digests joined in ascending order of the dance's name.  
