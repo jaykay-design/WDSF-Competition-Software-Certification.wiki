@@ -63,17 +63,17 @@ Example for adjudicator "John Doe" in final round:
 
 Scores for couples in round X
 
-Waltz: 100: 8.75, 187:7.5, 171:9 = sha1("1008.75**1719**1877.5") = <span>a44de6a8dfceb50a9daec8bbd6396978922b89dc</span>  
-Tango: 100: 8.5, 187: 9.5, 171:7.25 = sha1("1008.5**1717.25**1879.5") = <span>c761c665d845ee817bc0dd762236f80d71c8e839</span>  
-Quickstep: 100: 7.5, 187: 9, 171:6.25 = sha1("1007.5**1716.25**1879") = <span><span>ea84c0bce571cc908c8de232d286bb9ff1b211e1</span></span>
+Waltz: 100: 8.75, 187:7.5, 171:9 = sha1("1008.75**1719**1877.5") = 82227d25bb9e1f2556fccb2a71fb289124542c34
+Tango: 100: 8.5, 187: 9.5, 171:7.25 = sha1("1008.5**1717.25**1879.5") = 2c34da88c5645d8b76f7edcb6864a6910de28251
+Quickstep: 100: 7.5, 187: 9, 171:6.25 = sha1("1007.5**1716.25**1879") = 02422aef442f944b1681de6652e8357de0b3c5ce
 
 Order of dances = **Q**uickstep **T**ango **W**altz
 
-sha1(ea84c0bce571cc908c8de232d286bb9ff1b211e1**c761c665d845ee817bc0dd762236f80d71c8e839**a44de6a8dfceb50a9daec8bbd6396978922b89dc) = 4f14ed8186878b69c54dd84873ada53beac6**ea49**
+sha1(02422aef442f944b1681de6652e8357de0b3c5ce**2c34da88c5645d8b76f7edcb6864a6910de28251**82227d25bb9e1f2556fccb2a71fb289124542c34) = 57b56e42c104047a9da3d05988221630a822**183e**
 
 **Join hashes binary not as strings!**
 
-Checksum for "John Doe" in final round = ea49 (59977) mod 10000 = **9977**
+Checksum for "John Doe" in final round = 183e (6206) mod 10000 = **6206**
 
 ## Checksum security
 
