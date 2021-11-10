@@ -16,10 +16,6 @@ If you have any further questions on the certification process please get in con
 
 One requirement is to support the [WDSF API](https://github.com/jaykay-design/WDSF-API/wiki) to transmit results back to WDSF. 
 
-### Grand Slam Exchange Format 
-
-The requirements are mentioning to read back results from the new judging system that is used in grand slam finals. This new judging system might also be used in other championships in the future. You can find a description of the format [here](Grand-Slam-Exchange-Format_491816.html) 
-
 ## Contact 
 
 Mr. Dallas Williams,  WDSF Sport Commission, Technical Department Mail: dallas.williams@wdsf.org
