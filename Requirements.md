@@ -1137,7 +1137,7 @@ should
 
 <td>
 
-The software should be able to write the relevant data (judges, couples, heats) in the format used by the official WDSF judging software. For information on the format please see [https://bitbucket.org/signalkontor/wdsf-judging-client/wiki/Format_of_data](https://bitbucket.org/signalkontor/wdsf-judging-client/wiki/Format_of_data)
+The software should be able to write the relevant data (couples, heats, scores) in [the format](https://github.com/jaykay-design/WDSF-Competition-Software-Certification/blob/master/documents/World_Dance_Tree.zip) used by the WDSF Media Team.
 
 </td>
 
